@@ -6,7 +6,7 @@
 
 ### Commit
 
-[type]:[subject]
+[type]: [subject]
 
 [body]. Issue #nºissue
 **Ejemplo**: 
