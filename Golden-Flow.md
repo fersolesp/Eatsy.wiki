@@ -1,3 +1,3 @@
-**Nomenclatura**: [enlace a nomenclatura]()
+*Nomenclatura*: [enlace a nomenclatura]()
 
-**Pasos a seguir**
+*Pasos a seguir*
