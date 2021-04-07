@@ -8,6 +8,7 @@
 4. *Hacer, comitear y pushear la tarea*
 5. *Mover la Issue a "In Review"
 6. *Abrir Pull Request hacia develop*
+
     !!IMPORTANTE!! ESPERAR MINIMO 10 MINUTOS ANTES PONER EN "DONE" O ACEPTAR LA PULL REQUEST
 7. *Revisar la tarea, preferiblemente por otro miembro*
 8. *Mover Issue a "Done"
