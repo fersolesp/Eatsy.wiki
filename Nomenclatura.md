@@ -1,9 +1,9 @@
 ## Branch
-#nºissue-nombreusuario
+nombreusuario-#nºissue
 
 **Ejemplo**: 
 
-#11-marmarser5
+marmarser5-#11
 
 ## Commit
 
