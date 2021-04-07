@@ -6,9 +6,10 @@
 
 ### Commit
 
-[type]: [subject]
+(type): (subject)
 
-[body]. Issue #nºissue
+(body). Issue #nºissue
+
 **Ejemplo**: 
 fix: Cambio en la pagina principal
 
