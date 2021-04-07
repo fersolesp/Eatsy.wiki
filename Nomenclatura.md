@@ -10,6 +10,7 @@
 (body). Issue #nºissue
 
 **Ejemplo**: 
+
 fix: Cambio en la pagina principal
 
 Se ha cambiado la imagen de fondo y se han implementado nuevos botones para acceder a Eatsy o para realizar el pago, dependiendo de si el usuario registrado ya ha pagado o no su suscripción. Issue #11
