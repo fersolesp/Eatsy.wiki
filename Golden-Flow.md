@@ -15,8 +15,8 @@
 9. **Aceptar y mergear la Pull Request**
 
 # ¿Qué van a revisar?
-* Issues "In Progress": al menos el 75% de las Issues "In Progress" deben coincidir con la creación CORRECTA de una branch
-* Issues "In Review": al menos el 75% de las Issues "In Review" deben coincidir con la creación CORRECTA de una Pull Request
-* Issues "Done": al menos el 75% de las Issues "Done" deben coincidir con el merge CORRECTO de una Pull Request a Develop
-* Heroku: al menos el 75% de los releases deben coincidir con el merge CORRECTO de una Pull Request a Master
-* Travis: al menos el 80% de los builds en Travis deben haber pasado correctamente
+* **Issues "In Progress":** al menos el 75% de las Issues "In Progress" deben coincidir con la creación CORRECTA de una branch
+* **Issues "In Review":** al menos el 75% de las Issues "In Review" deben coincidir con la creación CORRECTA de una Pull Request
+* **Issues "Done":** al menos el 75% de las Issues "Done" deben coincidir con el merge CORRECTO de una Pull Request a Develop
+* **Heroku:** al menos el 75% de los releases deben coincidir con el merge CORRECTO de una Pull Request a Master
+* **Travis:** al menos el 80% de los builds en Travis deben haber pasado correctamente
